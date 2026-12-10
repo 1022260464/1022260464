@@ -22,50 +22,17 @@
 
 <h3><strong>技术栈</strong></h3>
 
-<div align="center">
-
-  <img
-    src="https://img.shields.io/static/v1?label=Java&amp;message=Backend&amp;color=FFDA3D&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=openjdk&amp;logoColor=11130F"
-    alt="Java Backend"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=Java&amp;message=Microservices&amp;color=FFF1A6&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=spring&amp;logoColor=6DB33F"
-    alt="Java Microservices"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=Python&amp;message=AI&amp;color=BFD7FF&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=python&amp;logoColor=3776AB"
-    alt="Python AI"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=Large&amp;message=Language%20Model&amp;color=D9D1FF&amp;labelColor=F8F9F6&amp;style=for-the-badge"
-    alt="Large Language Model"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=AI&amp;message=Agent&amp;color=FFD8E5&amp;labelColor=F8F9F6&amp;style=for-the-badge"
-    alt="AI Agent"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=OpenCV&amp;message=Vision&amp;color=DDD7FF&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=opencv&amp;logoColor=5C3EE8"
-    alt="OpenCV Vision"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=React&amp;message=Frontend&amp;color=CFEAFF&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=react&amp;logoColor=20232A"
-    alt="React"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=Vue&amp;message=Frontend&amp;color=CDEEDB&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=4FC08D"
-    alt="Vue"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=Next.js&amp;message=Fullstack&amp;color=F1F3F5&amp;labelColor=FFFFFF&amp;style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=000000"
-    alt="Next.js"
-  />
-  <img
-    src="https://img.shields.io/static/v1?label=Astro&amp;message=Website&amp;color=F4D7FF&amp;labelColor=F8F9F6&amp;style=for-the-badge&amp;logo=astro&amp;logoColor=BC52EE"
-    alt="Astro"
-  />
-
-</div>
+<p align="center">
+  <a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://spring.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://pytorch.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://opencv.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://vuejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://nextjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="42" height="42"/></a>&nbsp;&nbsp;
+  <a href="https://astro.build/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/astro/astro-original.svg" alt="Astro" width="42" height="42"/></a>
+</p>
 
 <h3><strong>正在学习</strong></h3>
 
@@ -76,6 +43,17 @@
 - [ ] OpenCV 计算机视觉项目实践
 - [ ] React / Vue / Next.js 前端工程
 - [ ] 算法与系统设计
+
+<h3><strong>GitHub 数据</strong></h3>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.zohan.tech/api?username=1022260464&show_icons=true&locale=cn&hide_border=true&bg_color=F8F9F6&title_color=11130F&text_color=63685F&icon_color=D9AE16" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.zohan.tech/api/top-langs/?username=1022260464&layout=compact&locale=cn&hide_border=true&bg_color=F8F9F6&title_color=11130F&text_color=63685F" alt="Top Langs"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=1022260464&locale=zh_Hans&hide_border=true&background=F8F9F6&stroke=D9D1C4&ring=D9AE16&fire=D9AE16&currStreakNum=11130F&sideNums=11130F&currStreakLabel=63685F&sideLabels=63685F&dates=9BA096" alt="GitHub Streak"/>
+</div>
 
 ---
 
