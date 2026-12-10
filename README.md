@@ -23,15 +23,18 @@
 <h3><strong>技术栈</strong></h3>
 
 <p align="center">
-  <a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://spring.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://pytorch.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://opencv.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://vuejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://nextjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="42" height="42"/></a>&nbsp;&nbsp;
-  <a href="https://astro.build/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/astro/astro-original.svg" alt="Astro" width="42" height="42"/></a>
+  <img alt="Java" src="https://img.shields.io/badge/Java-FFDA3D?style=for-the-badge&labelColor=F8F9F6&logo=openjdk&logoColor=11130F" />
+  <img alt="Spring" src="https://img.shields.io/badge/Spring-FFF1A6?style=for-the-badge&labelColor=F8F9F6&logo=spring&logoColor=6DB33F" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-BFD7FF?style=for-the-badge&labelColor=F8F9F6&logo=python&logoColor=3776AB" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-FFD9CC?style=for-the-badge&labelColor=F8F9F6&logo=pytorch&logoColor=EE4C2C" />
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-DDD7FF?style=for-the-badge&labelColor=F8F9F6&logo=opencv&logoColor=5C3EE8" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-D9F2EF?style=for-the-badge&labelColor=F8F9F6&logo=langchain&logoColor=1C3C3C" />
+  <img alt="React" src="https://img.shields.io/badge/React-CFEAFF?style=for-the-badge&labelColor=F8F9F6&logo=react&logoColor=149ECA" />
+  <img alt="Vue" src="https://img.shields.io/badge/Vue-CDEEDB?style=for-the-badge&labelColor=F8F9F6&logo=vuedotjs&logoColor=4FC08D" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-F1F3F5?style=for-the-badge&labelColor=F8F9F6&logo=nextdotjs&logoColor=000000" />
+  <img alt="Astro" src="https://img.shields.io/badge/Astro-F4D7FF?style=for-the-badge&labelColor=F8F9F6&logo=astro&logoColor=BC52EE" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-D6E4F5?style=for-the-badge&labelColor=F8F9F6&logo=postgresql&logoColor=4169E1" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-D4EBFF?style=for-the-badge&labelColor=F8F9F6&logo=docker&logoColor=2496ED" />
 </p>
 
 <h3><strong>正在学习</strong></h3>
